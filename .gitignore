@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Build artifacts
+/tmp/
+*.bin
+*.elf
+*.map
+
+# Secrets
+secrets.yaml
+wifi-secrets.yaml
